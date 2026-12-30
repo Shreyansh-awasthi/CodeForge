@@ -1,9 +1,9 @@
-import os
+﻿import os
 import sys
 import streamlit as st
 
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
-from researchh_analystagno import run_pipeline
+from codeforge import run_pipeline
 
 st.set_page_config(
     page_title="CodeForge | Agno Autonomous Architect",
